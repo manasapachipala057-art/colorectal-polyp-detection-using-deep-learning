@@ -1,0 +1,2 @@
+# Python dependencies for Colorectal Polyp Detection
+# Actual package names and versions will be added after checking the project code.
